@@ -1,0 +1,19 @@
+{
+  "name": "@meridian-rwa/core",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for agent-native interaction with tokenized real-world assets",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.0",
+    "typescript": "^5.3.0"
+  },
+  "keywords": ["rwa", "tokenized-assets", "defi", "ai-agents", "mcp"],
+  "license": "MIT"
+}
